@@ -1,0 +1,34 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+/* CONTAINER STYLING */
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* center horizontally */
+  margin-top: 50px;    /* spacing from top */
+}
+
+/* COLOR BOX */
+
+#color-box {
+  width: 200px;
+  height: 200px;
+  background-color: blue; /* default color */
+  margin: 20px 0;
+}
+
+
+/* BUTTON */
+
+#change-color-btn {
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
